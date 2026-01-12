@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1768069944 source:c:\users\dell\documents\mes dossiers isi\examen\squelette\main.cpp
+	<iostream>
+	"point.hpp"
+
+1768238626 c:\users\dell\documents\mes dossiers isi\examen\squelette\point.hpp
+	<iostream>
+
+1768238626 source:c:\users\dell\documents\mes dossiers isi\examen\squelette\point.cpp
+	"Point.hpp"
+
